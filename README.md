@@ -99,7 +99,7 @@ Expert networking and consultation platform, built as a set of independently dep
 **Key Contributions**
 
 - Event-driven communication between services over RabbitMQ, with publishers, consumers and separate worker processes
-- Elasticsearch indexing and search pipelines, kept in sync with MySQL through domain events
+- Elasticsearch indexing and search pipelines, kept in sync with PostgreSQL through domain events
 - Auth and session management: JWT with refresh tokens, Google OAuth, WebAuthn passkeys and OTP
 - Redis and BullMQ for caching, rate limiting, background jobs and scheduled tasks
 - Real-time chat, presence and notifications using Socket.IO and Pusher
