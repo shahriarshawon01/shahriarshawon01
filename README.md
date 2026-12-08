@@ -19,7 +19,7 @@
 I'm 30, self-taught, and I've been writing software professionally for 5+ years. Most of my work sits on
 the backend: enterprise ERP products early on, distributed microservices these days.
 
-Right now I'm a **Software Engineer at [StarConnect](https://www.starconnect.com/)**. The platform runs as a set of separate services that
+Right now I'm a **Senior Software Engineer at [StarConnect](https://www.starconnect.com/)**. The platform runs as a set of separate services that
 talk to each other over **RabbitMQ**, index their data in **Elasticsearch**, and ship to **Kubernetes**
 through a GitOps pipeline. I work across most of them, mainly on the NestJS side.
 
